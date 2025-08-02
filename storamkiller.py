@@ -39,4 +39,4 @@ if __name__ == "__main__":
         while True:
             time.sleep(1)
     except KeyboardInterrupt:
-        print("Stopping resource c
+        print("Stopping resource consumption.")
